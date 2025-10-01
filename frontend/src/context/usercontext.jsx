@@ -6,7 +6,7 @@ export const userdatacontext=createContext()
 
 function usercontext({children}) {
   //this is the backend server url
-  const serverurl="http://localhost:8000"
+  const serverurl="https://nova-backend-pxa6.onrender.com"
 
   const [userdata,setuserdata]=useState(null)
   const [frontendimage,setfrontendimage]=useState(null);
