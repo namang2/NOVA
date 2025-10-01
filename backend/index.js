@@ -15,7 +15,7 @@ const app=express();
 //***********mainly axios is used in frontend ti handle apis and cors is used in backend to give response to the frontend server only
 //it is the url of frontend all the response go to this port 5173 and all the request come from this url only
 app.use(cors({
-    origin:" http://localhost:5173",
+    origin:"https://nova-7nfb.onrender.com",
     credentials:true
 }))
 
